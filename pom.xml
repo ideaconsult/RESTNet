@@ -9,11 +9,15 @@
   <description>Skeleton REST application
 Code extracted from ambit:ambit-rest module  http://ambit.sourceforge.net</description>
   <scm>
-    <connection>scm:git:git://github.com/vedina/RESTNet.git</connection>
-    <developerConnection>scm:git:git@github.com:vedina/RESTNet.git</developerConnection>
-    <url>https://vedina.@github.com/vedina/RESTNet</url>
+    <connection>scm:git:https://github.com/ideaconsult/RESTNet.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/ideaconsult/RESTNet.git</developerConnection>
+    <url>https://github.com/ideaconsult/RESTNet</url>
   </scm>
-  <url>https://github.com/vedina/RESTNet</url>
+  <ciManagement>
+    <system>GitHub Actions</system>
+    <url>https://github.com/ideaconsult/RESTNet/actions</url>
+  </ciManagement>
+  <url>https://github.com/ideaconsult/RESTNet</url>
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <junit.version>4.8.1</junit.version>
@@ -24,7 +28,7 @@ Code extracted from ambit:ambit-rest module  http://ambit.sourceforge.net</descr
   </properties>
   <issueManagement>
     <system>GitHub</system>
-    <url>https://github.com/vedina/RESTNet/issues</url>
+    <url>https://github.com/ideaconsult/RESTNet/issues</url>
   </issueManagement>
   <repositories>
     <repository>
@@ -59,14 +63,6 @@ Code extracted from ambit:ambit-rest module  http://ambit.sourceforge.net</descr
       <url>https://nexus.ideaconsult.net/content/repositories/toxbank-releases</url>
     </repository>
     <repository>
-      <id>mvnrepository</id>
-      <name>mvnrepository</name>
-      <url>https://mvnrepository.com/</url>
-      <snapshots>
-        <enabled>false</enabled>
-      </snapshots>
-    </repository>
-    <repository>
       <id>repo1.maven.org</id>
       <name>repo1.maven.org</name>
       <url>https://repo1.maven.org/maven2</url>
@@ -74,7 +70,7 @@ Code extracted from ambit:ambit-rest module  http://ambit.sourceforge.net</descr
     <repository>
       <id>maven-restlet</id>
       <name>Public online Restlet repository</name>
-      <url>https://maven.restlet.com</url>
+      <url>https://maven.restlet.talend.com</url>
     </repository>
   </repositories>
   <dependencies>
