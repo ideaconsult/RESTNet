@@ -15,12 +15,14 @@ Test database (as per aalocal-test Maven profile)
 
 ## CI and snapshots
 
-Pull requests run Maven verification without Nexus credentials. After an upstream
-snapshot changes, use **Actions → Maven CI → Run workflow** on the desired branch
+Pushes and pull requests to the branches below run Maven verification
+without Nexus credentials.
+After an upstream snapshot changes, use
+**Actions → Maven CI → Run workflow** on the desired branch
 to rebuild against Nexus. Leave **Publish snapshots** unchecked for verification.
 
 The `master` branch builds `1.1.5-SNAPSHOT`. The `modbcum_update` branch builds
-`1.2.0-SNAPSHOT` with manual publication only.
+`1.2.0-SNAPSHOT`.
 
 Use JDK 8. CI compiles tests and packages test JARs without executing the tests.
 
@@ -36,7 +38,7 @@ snapshot uploads only. The repository variable `NEXUS_PUBLISH` controls publicat
 
 - Unset or `disabled` permits verification only.
 - `manual` enables publication through **Run workflow** with **Publish snapshots** checked.
-- `automatic` also publishes successful pushes to `master`.
+- `automatic` also publishes successful pushes to both branches.
 
 Publication rebuilds the verified commit on a fresh runner and skips test execution
 while retaining test JARs. It rejects superseded revisions. Maven uploads can fail
